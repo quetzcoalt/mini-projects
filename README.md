@@ -4,7 +4,7 @@ Mainly inspired by [Daniel Hirsch](https://www.youtube.com/@HirschDaniel) videos
 
 I try to follow the main video structure, adding some personal touches of course. 
 
-# [Directory Size](./0-dirsize):
+# [Directory Size](./0-dirsize)
 - It takes a directory path and computes its total size, using the `nftw()` function which recursively walks the directory tree and provides the metadata of each file and subdirectory, including the size in Bytes. 
 - I accumulate the size (in Bytes) of each individual file encountered in the traversal, and convert the total to either KiB, MiB or GiB for readability.
 - Some example conversion:
