@@ -1,6 +1,6 @@
 # Mini projects
 
-Mainly inspired by [Daniel Hirsch](https://www.youtube.com/@HirschDaniel) videos on YouTube. I like the idea of mini projects from time to time to keep track of my programming skills progress. 
+Mainly inspired by [Daniel Hirsch](https://www.youtube.com/@HirschDaniel) videos on YouTube. I like the idea of mini projects from time to time to keep my programming streak.
 
 I try to follow the main video structure, adding some personal touches of course. 
 
